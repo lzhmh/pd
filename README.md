@@ -208,6 +208,10 @@ https://notabug.org/
 
 （1）文本处理： http://www.txttool.com/
 
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=lzhmh/pd&type=Date)](https://star-history.com/#lzhmh/pd&Date)
+
 本页面只是收集Box，自用请勿宣传。
 
 所有资源全部搜集于网络
