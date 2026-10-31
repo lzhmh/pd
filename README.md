@@ -1,3 +1,10 @@
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=lzhmh/pd&type=Date)](https://star-history.com/#lzhmh/pd&Date)
+
+所有资源全部搜集于网络，仅供自用.
+
 # TVbox自用接口
 M3U to TXT convert
 https://guihet.com/convert-m3u-js.html
@@ -9,7 +16,7 @@ http://tonkiang.us/
 篡改猴(Tampermonkey)
 https://www.tampermonkey.net/index.php
 
-1、给英文不好的朋友
+1、英文不好
 
 GitHub 中文化插件 🔰https://greasyfork.org/zh-CN/scripts/435208
 
@@ -208,10 +215,3 @@ https://notabug.org/
 
 （1）文本处理： http://www.txttool.com/
 
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=lzhmh/pd&type=Date)](https://star-history.com/#lzhmh/pd&Date)
-
-本页面只是收集Box，自用请勿宣传。
-
-所有资源全部搜集于网络
