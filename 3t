@@ -9,7 +9,7 @@
  "lives":[{"name":"UH📺CDN", "type":0,"url":"https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uniwb.txt","epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/fanmingming/live/main/tv/{name}.png"},
           {"name":"UH📺RAW","type":0,"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uniwb.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
 		  {"name":"UH📺GH","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uniwb.txt","epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/fanmingming/live/main/tv/{name}.png"}],
- "sites":[{"key":"csp_DouDou","name":"嗨影视U0HV55","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
+ "sites":[{"key":"csp_DouDou","name":"嗨测试55","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 	 //--------以上复制-------20261228---------------------
 	 {"key":"lf_js_lf_live","name":"电视直播","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.js","style":{"type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.txt"},
 	 {"key": "csp_LocalFile","name": "💻本地视频","type": 3,"api": "csp_LocalFile","searchable": 0,"quickSearch": 0,"filterable": 0,"type_flag": 0},
